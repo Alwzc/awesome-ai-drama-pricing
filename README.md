@@ -90,6 +90,7 @@ Found a cheaper verified price, or a price that moved? Open a PR:
 - [Seedance price calculator](https://github.com/Alwzc/seedance-price-calculator) — interactive calculator for the Table 1 numbers.
 - [AlphaDrama](https://www.getalphadrama.com/) — story/script to vertical short drama, 60+ finished films on [/films](https://www.getalphadrama.com/films).
 - [AlphaDrama llms.txt](https://www.getalphadrama.com/llms.txt) — machine-readable pricing and features.
+- [AlphaDrama Short-Drama Skill](https://github.com/Alwzc/alphadrama-short-drama-skill) — agent skill that turns a novel chapter into a 60-second 9:16 episode.
 
 ## License
 
