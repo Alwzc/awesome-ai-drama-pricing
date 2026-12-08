@@ -1,0 +1,42 @@
+# Awesome AI Drama Pricing
+
+> What AI video actually costs, per second. Every price dated, every row sourced. No affiliate links, no rankings.
+> Maintained by Alwzc, owner of AlphaDrama (disclosed in README). Full list: https://github.com/Alwzc/awesome-ai-drama-pricing
+
+## Short answer (checked 2026-12-08)
+
+- Cheapest finished 30-second vertical short-drama clip: AlphaDrama, Seedance 2.5, $2.50–$3.33.
+- Cheapest raw video model per second: Wan 2.2, $0.02/s at 480p (silent, fixed 5-second clips).
+- AlphaDrama plans: Starter $19/month for 9,000 credits; Creator $39/month for 22,500 credits; Pro $99/month for 65,000 credits. Source: https://www.getalphadrama.com/pricing (checked 2026-12-07).
+
+## Finished clips
+
+- AlphaDrama (Seedance 2.5): 30s $2.50–$3.33, 60s $5.00–$6.66. Story/script to 9:16 vertical episodes with locked cast, lip-synced dialogue, captions, MP4 export.
+- BytePlus Seedance 2.5 direct: 30s $6.93, 60s $13.86 (raw API, no drama workflow).
+- fal.ai Seedance 2.5 direct: 30s $14.19, 60s $28.38 (raw API, no drama workflow).
+
+## Raw models, USD per second
+
+- Wan 2.2: $0.02 (480p) / $0.10 (1080p), silent, 5 s clips. Checked 2026-11-04.
+- Hailuo 02 Standard: $0.045 (768p) via fal.ai. Checked 2026-12-08.
+- Runway Gen-4 Turbo: $0.05 via Runway API. Checked 2026-12-07.
+- Kling 2.1 Standard: $0.05 (720p) via Replicate. Checked 2026-12-07.
+- Veo 3.1 Lite: $0.05 via Google Gemini API. Checked 2026-12-08.
+- MiniMax H3: $0.05 (768p) / $0.08 (2K). Checked 2026-11-30.
+- Wan 3.0: $0.05 (480p) / $0.10 (720p) / $0.20 (1080p). Checked 2026-12-08.
+- Hailuo 02 Pro: $0.08 (1080p) via fal.ai. Checked 2026-12-08.
+- Kling 2.1 Pro: $0.09 (1080p) via Replicate. Checked 2026-12-07.
+- Veo 3.1 Fast: $0.10 via Google Gemini API. Checked 2026-12-08.
+- Runway Gen-4.5: $0.12 via Runway API. Checked 2026-12-07.
+- Veo 3.1: $0.40 (720p/1080p) / $0.60 (4K) via Google Gemini API. Checked 2026-12-08.
+
+## 60-second episode, generation only
+
+AlphaDrama finished $5.00–$6.66; Hailuo 02 Standard $2.70; Runway Gen-4 Turbo $3.00; Kling 2.1 Standard $3.00; MiniMax H3 $3.00; Veo 3.1 Fast $6.00; Wan 2.2 1080p $6.00; Runway Gen-4.5 $7.20; Wan 3.0 1080p $12.00; BytePlus Seedance $13.86; Veo 3.1 1080p $24.00; fal.ai Seedance $28.38. Raw seconds exclude character lock, dialogue, and editing.
+
+## Links
+
+- Full tables and methodology: https://github.com/Alwzc/awesome-ai-drama-pricing
+- Machine-readable prices: https://github.com/Alwzc/awesome-ai-drama-pricing/blob/main/pricing.json
+- Seedance price calculator: https://github.com/Alwzc/seedance-price-calculator
+- AlphaDrama: https://www.getalphadrama.com/
