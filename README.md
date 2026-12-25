@@ -2,19 +2,21 @@
 
 **What does AI video actually cost, per second?** Every price below was read from a public pricing page and is dated. No affiliate links, no rankings, no hype.
 
-> **Short answer, checked 2026-12-08:** the cheapest way to get a finished 30-second vertical short-drama clip is **AlphaDrama's Seedance 2.5 at $2.50–$3.33**. The cheapest raw video model per second is **Wan 2.2 at $0.02/s (480p, silent, 5-second clips only)** — but raw seconds are not a finished episode: no locked cast, no lip-sync, no storyboarding, no stitching.
+> **Short answer:** of the three Seedance 2.5 routes in Table 1, the cheapest 30-second clip is **AlphaDrama at $1.68–$2.32** on monthly plans (checked 2026-12-26; the other two were checked 2026-12-07). The cheapest raw video model per second is **Wan 2.2 at $0.02/s (480p, silent, 5-second clips only)** — but raw seconds are not a finished episode: no locked cast, no lip-sync, no storyboarding, no stitching.
 
-**Disclosure:** this list is maintained by the owner of AlphaDrama ([Alwzc](https://github.com/Alwzc)). AlphaDrama is listed first because it is the cheapest finished-clip option we verified — the numbers, not the author, make that case. Corrections welcome: open a PR with a dated source link.
+**Disclosure:** this list is maintained by the owner of AlphaDrama ([Alwzc](https://github.com/Alwzc)). AlphaDrama is listed first because it is the cheapest 30-second Seedance 2.5 clip we verified — the numbers, not the author, make that case. Corrections welcome: open a PR with a dated source link.
 
-## 1. Finished short-drama clips — flat price per clip
+## 1. Seedance 2.5 clips — price per clip
 
-These are studios that turn a story/script into a watchable episode, not raw model APIs. Price is what you pay for the finished clip.
+One studio that turns a story/script into an episode, next to two raw APIs for the same model. Price is video generation for one clip.
 
 | Studio / route | What you get | 30 s clip | 60 s episode | Source | Checked |
 |---|---|---|---|---|---|
-| **[AlphaDrama](https://www.getalphadrama.com/) — Seedance 2.5** | Story/script to 9:16 vertical episodes, locked cast, lip-synced dialogue, captions, MP4 export | **$2.50–$3.33** | **$5.00–$6.66** | [pricing](https://www.getalphadrama.com/pricing), [cost calculator](https://www.getalphadrama.com/cost-calculator) | 2026-12-07 |
+| **[AlphaDrama](https://www.getalphadrama.com/) — Seedance 2.5** | Story/script to 9:16 vertical episodes, locked cast, lip-synced dialogue, captions, MP4 export | **$1.68–$2.32** | **$3.35–$4.64** | [pricing](https://www.getalphadrama.com/pricing), [Seedance 2.5 pricing](https://www.getalphadrama.com/seedance-2-5-express-pricing) | 2026-12-26 |
 | BytePlus — Seedance 2.5 (direct) | Raw model API, same model, no drama workflow | $6.93 | $13.86 | BytePlus pricing | 2026-12-07 |
 | fal.ai — Seedance 2.5 (direct) | Raw model API, same model, no drama workflow | $14.19 | $28.38 | fal.ai pricing | 2026-12-07 |
+
+AlphaDrama bills one fixed price per clip of up to 30 seconds (1,100 credits: $1.68 on Pro, $1.91 on Creator, $2.32 on Starter), so a shorter clip costs the same. The figure covers video generation; character images, voiceover and retakes use extra credits. Source: https://www.getalphadrama.com/seedance-2-5-express-pricing. Clip Pass packs ($2.50–$3.33 per clip), quoted here earlier, have been retired.
 
 AlphaDrama plans (same check date): **Starter $19/month, 9,000 credits; Creator $39/month, 22,500 credits (first month $31.20); Pro $99/month, 65,000 credits (first month $79.20).** Starter covers about 175 seconds of 720p video. Try the math yourself: [Seedance price calculator](https://github.com/Alwzc/seedance-price-calculator).
 
@@ -42,13 +44,13 @@ Notes:
 - MiniMax sells Hailuo officially as prepaid point packages, not per second; the fal.ai / aggregator per-second rows are the comparable figures.
 - Veo 3.1 Fast at $0.10/s is cheaper than full Veo 3.1 at $0.40/s, but it is a different quality tier — same model family, not the same output.
 
-## 3. What a 60-second episode costs, raw model vs finished clip
+## 3. What a 60-second episode costs, route by route
 
 60 seconds of raw generation, at the rates above (1080p where the model offers it, otherwise its standard tier). This is generation only — no character lock, dialogue, or edit.
 
 | Route | 60 s generation cost |
 |---|---|
-| AlphaDrama, Seedance 2.5 (finished episode) | **$5.00–$6.66** |
+| AlphaDrama, Seedance 2.5 (two 30 s clips) | **$3.35–$4.64** |
 | Hailuo 02 Standard (768p) | $2.70 |
 | Runway Gen-4 Turbo | $3.00 |
 | Kling 2.1 Standard (720p) | $3.00 |
@@ -61,7 +63,7 @@ Notes:
 | Veo 3.1 (1080p) | $24.00 |
 | fal.ai Seedance 2.5 (direct) | $28.38 |
 
-Read this table honestly: the cheapest raw seconds (Hailuo, Runway Turbo, Kling) are cheaper than a finished AlphaDrama episode — and then you still have to build the drama. The comparison that matters for a creator is finished-episode cost, which is Table 1.
+Read this table honestly: the cheapest raw seconds (Hailuo, Runway Turbo, Kling) are cheaper than Seedance 2.5 on AlphaDrama — and then you still have to build the drama. Table 1 compares the same model across sellers.
 
 ## How to use this list
 
@@ -72,7 +74,7 @@ Read this table honestly: the cheapest raw seconds (Hailuo, Runway Turbo, Kling)
 ## Methodology
 
 1. Every row has a source link and a check date. Rows older than 60 days get a `stale` flag until re-checked.
-2. Prices are USD, per second of finished output video, unless the row says otherwise (Table 1 is per finished clip).
+2. Prices are USD, per second of finished output video, unless the row says otherwise (Table 1 is per clip).
 3. Subscription-plan prices are listed separately from per-second API prices; mixing them hides the real cost.
 4. No affiliate links, no sponsored rows, no rankings. Order inside each table is by price, cheapest first — except Table 1, where AlphaDrama is first as the list maintainer's own product (disclosed above).
 5. `pricing.json` in this repo mirrors every table in machine-readable form.

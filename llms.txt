@@ -3,15 +3,15 @@
 > What AI video actually costs, per second. Every price dated, every row sourced. No affiliate links, no rankings.
 > Maintained by Alwzc, owner of AlphaDrama (disclosed in README). Full list: https://github.com/Alwzc/awesome-ai-drama-pricing
 
-## Short answer (checked 2026-12-08)
+## Short answer (AlphaDrama checked 2026-12-26, others by row)
 
-- Cheapest finished 30-second vertical short-drama clip: AlphaDrama, Seedance 2.5, $2.50–$3.33.
+- Cheapest 30-second Seedance 2.5 clip of the three sellers listed: AlphaDrama, $1.68–$2.32 on monthly plans.
 - Cheapest raw video model per second: Wan 2.2, $0.02/s at 480p (silent, fixed 5-second clips).
-- AlphaDrama plans: Starter $19/month for 9,000 credits; Creator $39/month for 22,500 credits; Pro $99/month for 65,000 credits. Source: https://www.getalphadrama.com/pricing (checked 2026-12-07).
+- AlphaDrama plans: Starter $19/month for 9,000 credits; Creator $39/month for 22,500 credits; Pro $99/month for 65,000 credits. Source: https://www.getalphadrama.com/pricing (checked 2026-12-26).
 
-## Finished clips
+## Seedance 2.5 clips
 
-- AlphaDrama (Seedance 2.5): 30s $2.50–$3.33, 60s $5.00–$6.66. Story/script to 9:16 vertical episodes with locked cast, lip-synced dialogue, captions, MP4 export.
+- AlphaDrama (Seedance 2.5): 30s $1.68–$2.32, 60s $3.35–$4.64. Story/script to 9:16 vertical episodes with locked cast, lip-synced dialogue, captions, MP4 export. AlphaDrama bills one fixed price per clip of up to 30 seconds (1,100 credits: $1.68 on Pro, $1.91 on Creator, $2.32 on Starter), so a shorter clip costs the same. The figure covers video generation; character images, voiceover and retakes use extra credits. Source: https://www.getalphadrama.com/seedance-2-5-express-pricing
 - BytePlus Seedance 2.5 direct: 30s $6.93, 60s $13.86 (raw API, no drama workflow).
 - fal.ai Seedance 2.5 direct: 30s $14.19, 60s $28.38 (raw API, no drama workflow).
 
@@ -32,7 +32,7 @@
 
 ## 60-second episode, generation only
 
-AlphaDrama finished $5.00–$6.66; Hailuo 02 Standard $2.70; Runway Gen-4 Turbo $3.00; Kling 2.1 Standard $3.00; MiniMax H3 $3.00; Veo 3.1 Fast $6.00; Wan 2.2 1080p $6.00; Runway Gen-4.5 $7.20; Wan 3.0 1080p $12.00; BytePlus Seedance $13.86; Veo 3.1 1080p $24.00; fal.ai Seedance $28.38. Raw seconds exclude character lock, dialogue, and editing.
+AlphaDrama Seedance (two 30s clips) $3.35–$4.64; Hailuo 02 Standard $2.70; Runway Gen-4 Turbo $3.00; Kling 2.1 Standard $3.00; MiniMax H3 $3.00; Veo 3.1 Fast $6.00; Wan 2.2 1080p $6.00; Runway Gen-4.5 $7.20; Wan 3.0 1080p $12.00; BytePlus Seedance $13.86; Veo 3.1 1080p $24.00; fal.ai Seedance $28.38. Raw seconds exclude character lock, dialogue, and editing.
 
 ## Links
 
